@@ -1,9 +1,9 @@
 [
   {
     "full_name": "pallets/flask",
-    "stargazers_count": 75314,
+    "stargazers_count": 75359,
     "open_issues_count": 4,
-    "forks_count": 17307
+    "forks_count": 17324
   },
   {
     "full_name": "GeekyAnts/react-pluggable",
@@ -13,15 +13,15 @@
   },
   {
     "full_name": "hashicorp/vagrant",
-    "stargazers_count": 27242,
-    "open_issues_count": 760,
+    "stargazers_count": 27244,
+    "open_issues_count": 761,
     "forks_count": 4421
   },
   {
     "full_name": "LonamiWebs/Telethon",
-    "stargazers_count": 12064,
+    "stargazers_count": 12066,
     "open_issues_count": 1,
-    "forks_count": 1662
+    "forks_count": 1663
   },
   {
     "full_name": "akinason/RIMSCloud",
@@ -31,19 +31,19 @@
   },
   {
     "full_name": "ComponentFactory/Krypton",
-    "stargazers_count": 2091,
+    "stargazers_count": 2092,
     "open_issues_count": 177,
-    "forks_count": 709
+    "forks_count": 710
   },
   {
     "full_name": "VBA-tools/VBA-JSON",
     "stargazers_count": 2148,
     "open_issues_count": 137,
-    "forks_count": 622
+    "forks_count": 620
   },
   {
     "full_name": "gearman/gearmand",
-    "stargazers_count": 764,
+    "stargazers_count": 763,
     "open_issues_count": 39,
     "forks_count": 161
   },
@@ -51,7 +51,7 @@
     "full_name": "frictionlessdata/frictionless-py",
     "stargazers_count": 861,
     "open_issues_count": 282,
-    "forks_count": 204
+    "forks_count": 205
   },
   {
     "full_name": "okfn/messytables",
@@ -61,7 +61,7 @@
   },
   {
     "full_name": "holgi/fastapi-permissions",
-    "stargazers_count": 651,
+    "stargazers_count": 650,
     "open_issues_count": 17,
     "forks_count": 49
   },
@@ -79,20 +79,20 @@
   },
   {
     "full_name": "sequelize/cli",
-    "stargazers_count": 2553,
+    "stargazers_count": 2552,
     "open_issues_count": 163,
     "forks_count": 523
   },
   {
     "full_name": "django-mptt/django-mptt",
-    "stargazers_count": 2966,
+    "stargazers_count": 2968,
     "open_issues_count": 0,
     "forks_count": 465
   },
   {
     "full_name": "django/django",
-    "stargazers_count": 91937,
-    "open_issues_count": 535,
-    "forks_count": 35068
+    "stargazers_count": 91863,
+    "open_issues_count": 538,
+    "forks_count": 35012
   }
 ]
