@@ -1,27 +1,27 @@
 [
   {
     "full_name": "pallets/flask",
-    "stargazers_count": 74781,
+    "stargazers_count": 74703,
     "open_issues_count": 4,
     "forks_count": 17339
   },
   {
     "full_name": "GeekyAnts/react-pluggable",
-    "stargazers_count": 201,
+    "stargazers_count": 202,
     "open_issues_count": 6,
-    "forks_count": 27
+    "forks_count": 28
   },
   {
     "full_name": "hashicorp/vagrant",
     "stargazers_count": 27244,
     "open_issues_count": 762,
-    "forks_count": 4423
+    "forks_count": 4422
   },
   {
     "full_name": "LonamiWebs/Telethon",
-    "stargazers_count": 12064,
+    "stargazers_count": 12065,
     "open_issues_count": 1,
-    "forks_count": 1661
+    "forks_count": 1662
   },
   {
     "full_name": "akinason/RIMSCloud",
@@ -37,7 +37,7 @@
   },
   {
     "full_name": "VBA-tools/VBA-JSON",
-    "stargazers_count": 2148,
+    "stargazers_count": 2149,
     "open_issues_count": 137,
     "forks_count": 621
   },
@@ -73,26 +73,26 @@
   },
   {
     "full_name": "django-background-tasks/django-background-tasks",
-    "stargazers_count": 620,
+    "stargazers_count": 619,
     "open_issues_count": 99,
     "forks_count": 150
   },
   {
     "full_name": "sequelize/cli",
-    "stargazers_count": 2553,
+    "stargazers_count": 2554,
     "open_issues_count": 163,
     "forks_count": 523
   },
   {
     "full_name": "django-mptt/django-mptt",
-    "stargazers_count": 2969,
+    "stargazers_count": 2971,
     "open_issues_count": 0,
-    "forks_count": 464
+    "forks_count": 466
   },
   {
     "full_name": "django/django",
-    "stargazers_count": 91347,
-    "open_issues_count": 536,
-    "forks_count": 35034
+    "stargazers_count": 91313,
+    "open_issues_count": 529,
+    "forks_count": 35038
   }
 ]
