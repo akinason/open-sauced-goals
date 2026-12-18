@@ -1,9 +1,9 @@
 [
   {
     "full_name": "pallets/flask",
-    "stargazers_count": 73561,
+    "stargazers_count": 73620,
     "open_issues_count": 4,
-    "forks_count": 17356
+    "forks_count": 17364
   },
   {
     "full_name": "GeekyAnts/react-pluggable",
@@ -13,13 +13,13 @@
   },
   {
     "full_name": "hashicorp/vagrant",
-    "stargazers_count": 27250,
+    "stargazers_count": 27249,
     "open_issues_count": 762,
-    "forks_count": 4422
+    "forks_count": 4420
   },
   {
     "full_name": "LonamiWebs/Telethon",
-    "stargazers_count": 12062,
+    "stargazers_count": 12063,
     "open_issues_count": 1,
     "forks_count": 1659
   },
@@ -31,13 +31,13 @@
   },
   {
     "full_name": "ComponentFactory/Krypton",
-    "stargazers_count": 2092,
+    "stargazers_count": 2091,
     "open_issues_count": 177,
-    "forks_count": 710
+    "forks_count": 708
   },
   {
     "full_name": "VBA-tools/VBA-JSON",
-    "stargazers_count": 2148,
+    "stargazers_count": 2147,
     "open_issues_count": 137,
     "forks_count": 621
   },
@@ -49,13 +49,13 @@
   },
   {
     "full_name": "frictionlessdata/frictionless-py",
-    "stargazers_count": 864,
-    "open_issues_count": 288,
-    "forks_count": 214
+    "stargazers_count": 865,
+    "open_issues_count": 290,
+    "forks_count": 215
   },
   {
     "full_name": "okfn/messytables",
-    "stargazers_count": 393,
+    "stargazers_count": 394,
     "open_issues_count": 38,
     "forks_count": 113
   },
@@ -79,20 +79,20 @@
   },
   {
     "full_name": "sequelize/cli",
-    "stargazers_count": 2552,
+    "stargazers_count": 2551,
     "open_issues_count": 163,
-    "forks_count": 522
+    "forks_count": 521
   },
   {
     "full_name": "django-mptt/django-mptt",
-    "stargazers_count": 2973,
-    "open_issues_count": 0,
+    "stargazers_count": 2974,
+    "open_issues_count": 1,
     "forks_count": 467
   },
   {
     "full_name": "django/django",
-    "stargazers_count": 90131,
-    "open_issues_count": 550,
-    "forks_count": 34881
+    "stargazers_count": 90192,
+    "open_issues_count": 557,
+    "forks_count": 34488
   }
 ]
