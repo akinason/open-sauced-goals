@@ -1,9 +1,9 @@
 [
   {
     "full_name": "pallets/flask",
-    "stargazers_count": 73840,
-    "open_issues_count": 4,
-    "forks_count": 17391
+    "stargazers_count": 73922,
+    "open_issues_count": 5,
+    "forks_count": 17392
   },
   {
     "full_name": "GeekyAnts/react-pluggable",
@@ -13,15 +13,15 @@
   },
   {
     "full_name": "hashicorp/vagrant",
-    "stargazers_count": 27247,
-    "open_issues_count": 764,
-    "forks_count": 4411
+    "stargazers_count": 27249,
+    "open_issues_count": 765,
+    "forks_count": 4412
   },
   {
     "full_name": "LonamiWebs/Telethon",
     "stargazers_count": 12068,
     "open_issues_count": 1,
-    "forks_count": 1661
+    "forks_count": 1663
   },
   {
     "full_name": "akinason/RIMSCloud",
@@ -33,7 +33,7 @@
     "full_name": "ComponentFactory/Krypton",
     "stargazers_count": 2091,
     "open_issues_count": 177,
-    "forks_count": 710
+    "forks_count": 708
   },
   {
     "full_name": "VBA-tools/VBA-JSON",
@@ -50,8 +50,8 @@
   {
     "full_name": "frictionlessdata/frictionless-py",
     "stargazers_count": 870,
-    "open_issues_count": 305,
-    "forks_count": 222
+    "open_issues_count": 313,
+    "forks_count": 229
   },
   {
     "full_name": "okfn/messytables",
@@ -75,13 +75,13 @@
     "full_name": "django-background-tasks/django-background-tasks",
     "stargazers_count": 620,
     "open_issues_count": 99,
-    "forks_count": 150
+    "forks_count": 151
   },
   {
     "full_name": "sequelize/cli",
     "stargazers_count": 2552,
-    "open_issues_count": 164,
-    "forks_count": 519
+    "open_issues_count": 160,
+    "forks_count": 518
   },
   {
     "full_name": "django-mptt/django-mptt",
@@ -91,8 +91,8 @@
   },
   {
     "full_name": "django/django",
-    "stargazers_count": 90423,
-    "open_issues_count": 604,
-    "forks_count": 34505
+    "stargazers_count": 90519,
+    "open_issues_count": 583,
+    "forks_count": 34529
   }
 ]
